@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🧠 Digital Mental Health & Psychological Support System  
 ## Smart India Hackathon (SIH) 2025  
 
@@ -126,3 +127,6 @@ The **Digital Mental Health & Psychological Support System** aims to bridge the 
 
 ### 🏆 Smart India Hackathon 2025  
 **Team: DYNAMIC THINKERS** 
+=======
+# Smart-India-Hackathon-SIH-
+>>>>>>> fa1e8f354085e6027262c8a31182a21da46aa442
